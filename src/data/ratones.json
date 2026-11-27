@@ -1,0 +1,112 @@
+[
+  {
+    "id": "logitech-g-pro-x-superlight-2",
+    "nombre": "G Pro X Superlight 2",
+    "marca": "Logitech",
+    "categoria": "ratones",
+    "precio": 169,
+    "precioOferta": 149,
+    "destacado": true,
+    "descripcion": "El ratón más usado en la escena profesional de Counter-Strike. Forma simétrica, 60 gramos e inalámbrico LIGHTSPEED.",
+    "imagen": "/img/productos/logitech-g-pro-x-superlight-2.svg",
+    "especificaciones": {
+      "Peso": "60 g",
+      "Sensor": "HERO 2",
+      "DPI máximo": "44.000",
+      "Polling rate": "Hasta 8.000 Hz",
+      "Conexión": "Inalámbrica LIGHTSPEED / USB-C",
+      "Forma": "Simétrica"
+    }
+  },
+  {
+    "id": "logitech-g-pro-x-superlight-2-dex",
+    "nombre": "G Pro X Superlight 2 DEX",
+    "marca": "Logitech",
+    "categoria": "ratones",
+    "precio": 169,
+    "destacado": false,
+    "descripcion": "La versión ergonómica del Superlight 2, diseñada junto a jugadores profesionales para quien prefiere apoyar toda la mano.",
+    "imagen": "/img/productos/logitech-g-pro-x-superlight-2-dex.svg",
+    "especificaciones": {
+      "Peso": "60 g",
+      "Sensor": "HERO 2",
+      "DPI máximo": "44.000",
+      "Polling rate": "Hasta 8.000 Hz",
+      "Conexión": "Inalámbrica LIGHTSPEED / USB-C",
+      "Forma": "Ergonómica (diestro)"
+    }
+  },
+  {
+    "id": "razer-deathadder-v4-pro",
+    "nombre": "DeathAdder V4 Pro",
+    "marca": "Razer",
+    "categoria": "ratones",
+    "precio": 179,
+    "destacado": true,
+    "descripcion": "La última generación del ergonómico más famoso de Razer. Más ligero que nunca y con sensor Focus Pro de nueva generación.",
+    "imagen": "/img/productos/razer-deathadder-v4-pro.svg",
+    "especificaciones": {
+      "Peso": "56 g",
+      "Sensor": "Focus Pro 45K",
+      "DPI máximo": "45.000",
+      "Polling rate": "Hasta 8.000 Hz",
+      "Conexión": "Inalámbrica HyperSpeed / USB-C",
+      "Forma": "Ergonómica (diestro)"
+    }
+  },
+  {
+    "id": "razer-deathadder-v3-pro",
+    "nombre": "DeathAdder V3 Pro",
+    "marca": "Razer",
+    "categoria": "ratones",
+    "precio": 159,
+    "precioOferta": 129,
+    "destacado": false,
+    "descripcion": "El ergonómico que conquistó a medio circuito profesional. Una forma probada durante años, ahora a un precio más bajo.",
+    "imagen": "/img/productos/razer-deathadder-v3-pro.svg",
+    "especificaciones": {
+      "Peso": "63 g",
+      "Sensor": "Focus Pro 30K",
+      "DPI máximo": "30.000",
+      "Polling rate": "1.000 Hz (4.000 Hz con dongle HyperPolling)",
+      "Conexión": "Inalámbrica HyperSpeed / USB-C",
+      "Forma": "Ergonómica (diestro)"
+    }
+  },
+  {
+    "id": "razer-viper-v3-pro",
+    "nombre": "Viper V3 Pro",
+    "marca": "Razer",
+    "categoria": "ratones",
+    "precio": 179,
+    "destacado": false,
+    "descripcion": "Simétrico, ultraligero y desarrollado con jugadores de élite. La opción de Razer para quien busca velocidad pura.",
+    "imagen": "/img/productos/razer-viper-v3-pro.svg",
+    "especificaciones": {
+      "Peso": "54 g",
+      "Sensor": "Focus Pro 35K",
+      "DPI máximo": "35.000",
+      "Polling rate": "Hasta 8.000 Hz",
+      "Conexión": "Inalámbrica HyperSpeed / USB-C",
+      "Forma": "Simétrica"
+    }
+  },
+  {
+    "id": "zowie-ec2-cw",
+    "nombre": "EC2-CW",
+    "marca": "ZOWIE",
+    "categoria": "ratones",
+    "precio": 149,
+    "destacado": false,
+    "descripcion": "La forma EC de toda la vida, ahora sin cable. Sin software ni florituras: conectar y jugar.",
+    "imagen": "/img/productos/zowie-ec2-cw.svg",
+    "especificaciones": {
+      "Peso": "77 g",
+      "Sensor": "3370",
+      "DPI": "400 / 800 / 1600 / 3200",
+      "Polling rate": "1.000 Hz",
+      "Conexión": "Inalámbrica con base receptora / USB-C",
+      "Forma": "Ergonómica (diestro)"
+    }
+  }
+]
