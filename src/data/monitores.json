@@ -1,0 +1,133 @@
+[
+  {
+    "id": "asus-rog-swift-oled-pg259qws-ace",
+    "nombre": "ROG Swift OLED PG259QWS Ace",
+    "marca": "ASUS",
+    "categoria": "monitores",
+    "precio": 1099,
+    "destacado": true,
+    "descripcion": "Monitor oficial del PGL CS2 Major Singapore 2026, el primer Major de Counter-Strike jugado sobre OLED. Panel Tandem WOLED de 24,5 pulgadas a 720 Hz con un tiempo de respuesta de 0,02 ms.",
+    "imagen": "/img/productos/asus-rog-swift-oled-pg259qws-ace.svg",
+    "especificaciones": {
+      "Tamaño": "24,5\"",
+      "Panel": "Tandem WOLED",
+      "Resolución": "1920 x 1080",
+      "Frecuencia": "720 Hz",
+      "Tiempo de respuesta": "0,02 ms (GtG)",
+      "Conexiones": "DisplayPort 2.1 (UHBR20), HDMI 2.1",
+      "Extra": "Sensor de posición para guardar la altura del monitor"
+    }
+  },
+  {
+    "id": "asus-rog-strix-oled-xg259qwpg-ace",
+    "nombre": "ROG Strix OLED XG259QWPG Ace",
+    "marca": "ASUS",
+    "categoria": "monitores",
+    "precio": 699,
+    "destacado": false,
+    "descripcion": "La versión más asequible de la gama OLED Ace de ASUS. 540 Hz en un panel OLED de 24,5 pulgadas pensado para shooters competitivos.",
+    "imagen": "/img/productos/asus-rog-strix-oled-xg259qwpg-ace.svg",
+    "especificaciones": {
+      "Tamaño": "24,5\"",
+      "Panel": "OLED",
+      "Resolución": "1920 x 1080",
+      "Frecuencia": "540 Hz",
+      "Tiempo de respuesta": "0,03 ms (GtG)",
+      "Conexiones": "DisplayPort, HDMI 2.1"
+    }
+  },
+  {
+    "id": "asus-rog-strix-xg248qsg-ace",
+    "nombre": "ROG Strix XG248QSG Ace",
+    "marca": "ASUS",
+    "categoria": "monitores",
+    "precio": 549,
+    "precioOferta": 499,
+    "destacado": false,
+    "descripcion": "Monitor oficial de los torneos BLAST Premier 2026. Panel Fast TN de 24,1 pulgadas con una frecuencia de refresco altísima para no perder ni un frame.",
+    "imagen": "/img/productos/asus-rog-strix-xg248qsg-ace.svg",
+    "especificaciones": {
+      "Tamaño": "24,1\"",
+      "Panel": "Fast TN",
+      "Resolución": "1920 x 1080",
+      "Frecuencia": "610 Hz (overclock)",
+      "Tiempo de respuesta": "0,2 ms (GtG)",
+      "Conexiones": "DisplayPort 1.4, HDMI 2.1"
+    }
+  },
+  {
+    "id": "zowie-xl2586x-plus",
+    "nombre": "XL2586X+",
+    "marca": "ZOWIE",
+    "categoria": "monitores",
+    "precio": 999,
+    "destacado": true,
+    "descripcion": "El monitor más rápido de ZOWIE: Fast TN a 600 Hz con DyAc 2 para una claridad de movimiento brutal. Lo usan jugadores como donk, m0NESY o NiKo.",
+    "imagen": "/img/productos/zowie-xl2586x-plus.svg",
+    "especificaciones": {
+      "Tamaño": "24,1\"",
+      "Panel": "Fast TN",
+      "Resolución": "1920 x 1080",
+      "Frecuencia": "600 Hz",
+      "Tecnología": "DyAc 2",
+      "Conexiones": "DisplayPort 1.4, HDMI 2.1",
+      "Extra": "Viseras laterales y S-Switch"
+    }
+  },
+  {
+    "id": "zowie-xl2566x-plus",
+    "nombre": "XL2566X+",
+    "marca": "ZOWIE",
+    "categoria": "monitores",
+    "precio": 699,
+    "destacado": false,
+    "descripcion": "400 Hz con panel Fast TN y DyAc 2. El punto medio de la gama X+ para quien quiere la claridad de ZOWIE sin llegar a los 600 Hz.",
+    "imagen": "/img/productos/zowie-xl2566x-plus.svg",
+    "especificaciones": {
+      "Tamaño": "24,5\"",
+      "Panel": "Fast TN",
+      "Resolución": "1920 x 1080",
+      "Frecuencia": "400 Hz",
+      "Tecnología": "DyAc 2",
+      "Conexiones": "DisplayPort 1.4, HDMI 2.0"
+    }
+  },
+  {
+    "id": "zowie-xl2566k",
+    "nombre": "XL2566K",
+    "marca": "ZOWIE",
+    "categoria": "monitores",
+    "precio": 599,
+    "precioOferta": 529,
+    "destacado": true,
+    "descripcion": "El monitor más usado por los profesionales de CS2. 360 Hz con DyAc+ y la estética sobria de siempre de ZOWIE.",
+    "imagen": "/img/productos/zowie-xl2566k.svg",
+    "especificaciones": {
+      "Tamaño": "24,5\"",
+      "Panel": "TN",
+      "Resolución": "1920 x 1080",
+      "Frecuencia": "360 Hz",
+      "Tecnología": "DyAc+",
+      "Conexiones": "DisplayPort 1.4, HDMI 2.0"
+    }
+  },
+  {
+    "id": "zowie-xl2546k",
+    "nombre": "XL2546K",
+    "marca": "ZOWIE",
+    "categoria": "monitores",
+    "precio": 449,
+    "precioOferta": 399,
+    "destacado": false,
+    "descripcion": "Un clásico de los torneos. 240 Hz con DyAc+, perfecto para empezar a jugar en serio sin gastar una fortuna.",
+    "imagen": "/img/productos/zowie-xl2546k.svg",
+    "especificaciones": {
+      "Tamaño": "24,5\"",
+      "Panel": "TN",
+      "Resolución": "1920 x 1080",
+      "Frecuencia": "240 Hz",
+      "Tecnología": "DyAc+",
+      "Conexiones": "DisplayPort 1.2, HDMI 2.0"
+    }
+  }
+]
