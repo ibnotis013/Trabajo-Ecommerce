@@ -1,0 +1,72 @@
+[
+  {
+    "id": "wooting-80he",
+    "nombre": "80HE",
+    "marca": "Wooting",
+    "categoria": "teclados",
+    "precio": 219,
+    "destacado": true,
+    "descripcion": "Teclado de switches magnéticos con rapid trigger y formato 80 %. Es la referencia entre los jugadores profesionales de CS2.",
+    "imagen": "/img/productos/wooting-80he.svg",
+    "especificaciones": {
+      "Formato": "80 % (TKL compacto)",
+      "Switches": "Lekker magnéticos",
+      "Polling rate": "8.000 Hz",
+      "Conexión": "USB-C con cable",
+      "Extra": "Rapid trigger y actuación ajustable"
+    }
+  },
+  {
+    "id": "wooting-60he-v2",
+    "nombre": "60HE v2",
+    "marca": "Wooting",
+    "categoria": "teclados",
+    "precio": 199,
+    "precioOferta": 179,
+    "destacado": false,
+    "descripcion": "El formato 60 % con switches magnéticos, ideal para dejar más espacio al ratón.",
+    "imagen": "/img/productos/wooting-60he-v2.svg",
+    "especificaciones": {
+      "Formato": "60 %",
+      "Switches": "Lekker magnéticos",
+      "Polling rate": "8.000 Hz",
+      "Conexión": "USB-C con cable",
+      "Extra": "Rapid trigger y actuación ajustable"
+    }
+  },
+  {
+    "id": "razer-huntsman-v3-pro-tkl",
+    "nombre": "Huntsman V3 Pro TKL",
+    "marca": "Razer",
+    "categoria": "teclados",
+    "precio": 249,
+    "destacado": false,
+    "descripcion": "Switches ópticos analógicos con rapid trigger y actuación regulable por tecla.",
+    "imagen": "/img/productos/razer-huntsman-v3-pro-tkl.svg",
+    "especificaciones": {
+      "Formato": "TKL",
+      "Switches": "Ópticos analógicos",
+      "Polling rate": "8.000 Hz",
+      "Conexión": "USB-C con cable",
+      "Extra": "Rapid trigger y rueda multifunción"
+    }
+  },
+  {
+    "id": "logitech-g-pro-x-tkl-rapid",
+    "nombre": "G Pro X TKL Rapid",
+    "marca": "Logitech",
+    "categoria": "teclados",
+    "precio": 229,
+    "precioOferta": 199,
+    "destacado": false,
+    "descripcion": "Teclado magnético de formato TKL con rapid trigger, pensado junto a jugadores profesionales.",
+    "imagen": "/img/productos/logitech-g-pro-x-tkl-rapid.svg",
+    "especificaciones": {
+      "Formato": "TKL",
+      "Switches": "Magnéticos analógicos",
+      "Polling rate": "1.000 Hz",
+      "Conexión": "USB-C con cable",
+      "Extra": "Rapid trigger"
+    }
+  }
+]
