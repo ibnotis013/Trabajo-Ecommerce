@@ -1,0 +1,67 @@
+[
+  {
+    "id": "artisan-ninja-fx-zero-xl",
+    "nombre": "Ninja FX Zero XL",
+    "marca": "Artisan",
+    "categoria": "alfombrillas",
+    "precio": 69,
+    "destacado": true,
+    "descripcion": "Alfombrilla japonesa muy valorada por los profesionales por su control y su tacto constante.",
+    "imagen": "/img/productos/artisan-ninja-fx-zero-xl.svg",
+    "especificaciones": {
+      "Superficie": "Tela de control",
+      "Tamaño": "490 x 420 mm",
+      "Grosor": "2 mm",
+      "Base": "Goma antideslizante"
+    }
+  },
+  {
+    "id": "logitech-g640",
+    "nombre": "G640",
+    "marca": "Logitech",
+    "categoria": "alfombrillas",
+    "precio": 29,
+    "precioOferta": 24,
+    "destacado": false,
+    "descripcion": "Un clásico de superficie media que siempre ha estado en los escenarios.",
+    "imagen": "/img/productos/logitech-g640.svg",
+    "especificaciones": {
+      "Superficie": "Tela de control",
+      "Tamaño": "460 x 400 mm",
+      "Grosor": "3 mm",
+      "Base": "Goma antideslizante"
+    }
+  },
+  {
+    "id": "zowie-g-sr-se",
+    "nombre": "G-SR-SE",
+    "marca": "ZOWIE",
+    "categoria": "alfombrillas",
+    "precio": 39,
+    "destacado": false,
+    "descripcion": "Alfombrilla de superficie rugosa y precisa, en el tono rojo de la edición especial.",
+    "imagen": "/img/productos/zowie-g-sr-se.svg",
+    "especificaciones": {
+      "Superficie": "Tela rugosa",
+      "Tamaño": "480 x 400 mm",
+      "Grosor": "3,5 mm",
+      "Base": "Goma antideslizante"
+    }
+  },
+  {
+    "id": "steelseries-qck-heavy-xl",
+    "nombre": "QcK Heavy XL",
+    "marca": "SteelSeries",
+    "categoria": "alfombrillas",
+    "precio": 34,
+    "destacado": false,
+    "descripcion": "Alfombrilla gruesa y estable, con mucho espacio para barridos amplios.",
+    "imagen": "/img/productos/steelseries-qck-heavy-xl.svg",
+    "especificaciones": {
+      "Superficie": "Tela de microtejido",
+      "Tamaño": "450 x 400 mm",
+      "Grosor": "6 mm",
+      "Base": "Goma antideslizante"
+    }
+  }
+]
