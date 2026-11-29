@@ -1,0 +1,22 @@
+:root {
+  --color-fondo: #0d0d0f;
+  --color-superficie: #17171b;
+  --color-superficie-alta: #1f1f25;
+  --color-borde: #2a2a30;
+  --color-texto: #ececf1;
+  --color-texto-suave: #9a9aa5;
+
+  --color-rojo: #e10600;
+  --color-rojo-hover: #ff2a1f;
+  --color-rojo-oscuro: #8b0000;
+
+  --color-exito: #2ecc71;
+  --color-aviso: #f5a623;
+
+  --fuente-base: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+
+  --radio: 8px;
+  --sombra: 0 4px 20px rgba(0, 0, 0, 0.45);
+  --ancho-maximo: 1200px;
+  --transicion: 0.2s ease;
+}
