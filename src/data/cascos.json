@@ -1,0 +1,68 @@
+[
+  {
+    "id": "hyperx-cloud-ii",
+    "nombre": "Cloud II",
+    "marca": "HyperX",
+    "categoria": "cascos",
+    "precio": 89,
+    "precioOferta": 69,
+    "destacado": true,
+    "descripcion": "Los cascos que más se ven en los escenarios. Cómodos para jornadas largas y con un sonido muy claro.",
+    "imagen": "/img/productos/hyperx-cloud-ii.svg",
+    "especificaciones": {
+      "Tipo": "Cerrados con cable",
+      "Sonido": "Estéreo y virtual 7.1",
+      "Micrófono": "Desmontable con cancelación de ruido",
+      "Conexión": "Jack 3,5 mm y USB"
+    }
+  },
+  {
+    "id": "hyperx-cloud-alpha",
+    "nombre": "Cloud Alpha",
+    "marca": "HyperX",
+    "categoria": "cascos",
+    "precio": 99,
+    "destacado": false,
+    "descripcion": "Cámaras de doble cavidad para separar graves y medios, con un sonido muy limpio.",
+    "imagen": "/img/productos/hyperx-cloud-alpha.svg",
+    "especificaciones": {
+      "Tipo": "Cerrados con cable",
+      "Sonido": "Estéreo",
+      "Micrófono": "Desmontable",
+      "Conexión": "Jack 3,5 mm"
+    }
+  },
+  {
+    "id": "logitech-g-pro-x-2-lightspeed",
+    "nombre": "G Pro X 2 Lightspeed",
+    "marca": "Logitech",
+    "categoria": "cascos",
+    "precio": 249,
+    "destacado": false,
+    "descripcion": "Cascos inalámbricos con drivers de grafeno pensados para el juego competitivo.",
+    "imagen": "/img/productos/logitech-g-pro-x-2-lightspeed.svg",
+    "especificaciones": {
+      "Tipo": "Cerrados inalámbricos",
+      "Sonido": "Drivers de grafeno de 50 mm",
+      "Micrófono": "Desmontable",
+      "Conexión": "Lightspeed, Bluetooth y USB-C"
+    }
+  },
+  {
+    "id": "razer-blackshark-v2-pro",
+    "nombre": "BlackShark V2 Pro",
+    "marca": "Razer",
+    "categoria": "cascos",
+    "precio": 199,
+    "precioOferta": 159,
+    "destacado": false,
+    "descripcion": "Ligeros, inalámbricos y con sonido muy definido para escuchar los pasos del rival.",
+    "imagen": "/img/productos/razer-blackshark-v2-pro.svg",
+    "especificaciones": {
+      "Tipo": "Cerrados inalámbricos",
+      "Sonido": "Drivers TriForce Titanium de 50 mm",
+      "Micrófono": "Desmontable HyperClear",
+      "Conexión": "HyperSpeed y USB-C"
+    }
+  }
+]
