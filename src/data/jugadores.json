@@ -1,0 +1,92 @@
+[
+  {
+    "id": "donk",
+    "nick": "donk",
+    "nombre": "Danil Kryshkovets",
+    "equipo": "Team Spirit",
+    "pais": "Rusia",
+    "rol": "Rifler",
+    "dpi": 800,
+    "sensibilidad": 1.4,
+    "resolucion": "1280x960",
+    "setup": {
+      "raton": "logitech-g-pro-x-superlight-2",
+      "monitor": "zowie-xl2586x-plus",
+      "teclado": "wooting-80he",
+      "alfombrilla": "artisan-ninja-fx-zero-xl",
+      "cascos": "hyperx-cloud-ii"
+    }
+  },
+  {
+    "id": "m0nesy",
+    "nick": "m0NESY",
+    "nombre": "Ilya Osipov",
+    "equipo": "G2 Esports",
+    "pais": "Rusia",
+    "rol": "AWPer",
+    "dpi": 400,
+    "sensibilidad": 2.0,
+    "resolucion": "1280x960",
+    "setup": {
+      "raton": "logitech-g-pro-x-superlight-2",
+      "monitor": "zowie-xl2586x-plus",
+      "teclado": "wooting-60he-v2",
+      "alfombrilla": "logitech-g640",
+      "cascos": "hyperx-cloud-alpha"
+    }
+  },
+  {
+    "id": "zywoo",
+    "nick": "ZywOo",
+    "nombre": "Mathieu Herbaut",
+    "equipo": "Team Vitality",
+    "pais": "Francia",
+    "rol": "AWPer",
+    "dpi": 400,
+    "sensibilidad": 2.0,
+    "resolucion": "1280x960",
+    "setup": {
+      "raton": "razer-viper-v3-pro",
+      "monitor": "zowie-xl2566k",
+      "teclado": "razer-huntsman-v3-pro-tkl",
+      "alfombrilla": "zowie-g-sr-se",
+      "cascos": "razer-blackshark-v2-pro"
+    }
+  },
+  {
+    "id": "niko",
+    "nick": "NiKo",
+    "nombre": "Nikola Kovač",
+    "equipo": "Falcons",
+    "pais": "Bosnia y Herzegovina",
+    "rol": "Rifler",
+    "dpi": 400,
+    "sensibilidad": 1.4,
+    "resolucion": "1280x960",
+    "setup": {
+      "raton": "razer-deathadder-v3-pro",
+      "monitor": "zowie-xl2586x-plus",
+      "teclado": "wooting-80he",
+      "alfombrilla": "steelseries-qck-heavy-xl",
+      "cascos": "hyperx-cloud-ii"
+    }
+  },
+  {
+    "id": "sh1ro",
+    "nick": "sh1ro",
+    "nombre": "Dmitriy Sokolov",
+    "equipo": "Team Spirit",
+    "pais": "Rusia",
+    "rol": "AWPer",
+    "dpi": 800,
+    "sensibilidad": 1.1,
+    "resolucion": "1280x960",
+    "setup": {
+      "raton": "logitech-g-pro-x-superlight-2-dex",
+      "monitor": "asus-rog-swift-oled-pg259qws-ace",
+      "teclado": "logitech-g-pro-x-tkl-rapid",
+      "alfombrilla": "logitech-g640",
+      "cascos": "logitech-g-pro-x-2-lightspeed"
+    }
+  }
+]
