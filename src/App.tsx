@@ -5,6 +5,7 @@ import DetalleProducto from './pages/DetalleProducto'
 import Carrito from './pages/Carrito'
 import Jugadores from './pages/Jugadores'
 import DetalleJugador from './pages/DetalleJugador'
+import NoEncontrada from './pages/NoEncontrada'
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
         <Route path="/carrito" element={<Carrito />} />
         <Route path="/jugadores" element={<Jugadores />} />
         <Route path="/jugadores/:id" element={<DetalleJugador />} />
+        <Route path="*" element={<NoEncontrada />} />
       </Routes>
     </BrowserRouter>
   )

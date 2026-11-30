@@ -6,4 +6,4 @@ function Jugadores() {
   )
 }
 
-export default Jugadores
+export default Jugadores 
