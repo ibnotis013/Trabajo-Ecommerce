@@ -1,9 +1,18 @@
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import Inicio from './pages/Inicio'
+import Catalogo from './pages/Catalogo'
+import DetalleProducto from './pages/DetalleProducto'
+
+
 function App() {
   return (
-    <main>
-      <h1>Pro Gear</h1>
-      <p>Periféricos competitivos para Counter-Strike 2</p>
-    </main>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Inicio />} />
+        <Route path="/catalogo" element={<Catalogo />} />
+        <Route path="/producto/:id" element={<DetalleProducto />} />
+      </Routes>
+    </BrowserRouter>
   )
 }
 
