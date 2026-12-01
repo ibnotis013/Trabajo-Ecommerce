@@ -1,0 +1,73 @@
+.pie {
+  margin-top: 4rem;
+  background: var(--color-superficie);
+  border-top: 2px solid var(--color-rojo-oscuro);
+}
+
+.pie-columnas {
+  display: grid;
+  grid-template-columns: 1.5fr 1.3fr 1fr 1fr;
+  gap: 2rem;
+  padding-top: 3rem;
+  padding-bottom: 2rem;
+}
+
+.pie h3 {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-texto);
+}
+
+.pie p {
+  font-size: 0.95rem;
+}
+
+.pie-logo {
+  margin-bottom: 0.75rem;
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--color-texto);
+}
+
+.pie-logo span {
+  color: var(--color-rojo);
+}
+
+.pie-lista li {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  color: var(--color-texto-suave);
+}
+
+.pie-lista a {
+  color: var(--color-texto-suave);
+}
+
+.pie-lista a:hover {
+  color: var(--color-rojo);
+}
+
+.pie-inferior {
+  padding: 1rem 0;
+  border-top: 1px solid var(--color-borde);
+  text-align: center;
+}
+
+.pie-inferior p {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 900px) {
+  .pie-columnas {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .pie-columnas {
+    grid-template-columns: 1fr;
+  }
+}
