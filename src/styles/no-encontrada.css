@@ -1,0 +1,23 @@
+.no-encontrada {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 0.5rem;
+}
+
+.no-encontrada-codigo {
+  margin: 0;
+  font-size: clamp(5rem, 20vw, 10rem);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--color-rojo);
+  text-shadow: 0 0 40px rgba(225, 6, 0, 0.35);
+}
+
+.no-encontrada p {
+  max-width: 420px;
+  margin-bottom: 1.5rem;
+}
