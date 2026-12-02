@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import '../styles/inicio.css'
+import TiendaFisica from '../components/TiendaFisica'
 
 const ventajas = [
   {
@@ -61,6 +62,9 @@ function Inicio() {
           ))}
         </div>
       </section>
+           
+      <TiendaFisica />
+    
     </main>
   )
 }
