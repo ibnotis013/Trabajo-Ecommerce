@@ -1,0 +1,79 @@
+.portada {
+  position: relative;
+  overflow: hidden;
+  padding: 6rem 0 5rem;
+  background:
+    radial-gradient(ellipse at 20% 0%, rgba(225, 6, 0, 0.28), transparent 55%),
+    linear-gradient(180deg, var(--color-superficie), var(--color-fondo));
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.portada-interior {
+  max-width: 820px;
+}
+
+.portada-etiqueta {
+  display: inline-block;
+  margin-bottom: 1.25rem;
+  padding: 0.3rem 0.9rem;
+  color: var(--color-rojo-hover);
+  border: 1px solid var(--color-rojo-oscuro);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.portada h1 span {
+  color: var(--color-rojo);
+}
+
+.portada-texto {
+  max-width: 620px;
+  font-size: 1.15rem;
+}
+
+.portada-botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.seccion {
+  padding-top: 4rem;
+}
+
+.seccion-cabecera {
+  max-width: 680px;
+  margin-bottom: 2rem;
+}
+
+.ventajas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.ventaja {
+  padding: 1.75rem;
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-top: 3px solid var(--color-rojo);
+  border-radius: var(--radio);
+}
+
+.ventaja p {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .portada {
+    padding: 4rem 0 3rem;
+  }
+
+  .ventajas {
+    grid-template-columns: 1fr;
+  }
+}
