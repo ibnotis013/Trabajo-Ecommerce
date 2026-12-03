@@ -1,0 +1,20 @@
+.destacados {
+  padding-top: 4rem;
+}
+
+.destacados-cabecera {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.destacados-cabecera h2 {
+  margin-bottom: 0.25rem;
+}
+
+.destacados-cabecera p {
+  margin: 0;
+}

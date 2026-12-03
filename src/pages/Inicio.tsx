@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import '../styles/inicio.css'
 import TiendaFisica from '../components/TiendaFisica'
+import ProductosDestacados from '../components/ProductosDestacados'
 
 const ventajas = [
   {
@@ -45,8 +46,11 @@ function Inicio() {
         </div>
       </section>
 
+<ProductosDestacados />
+
       <section className="contenedor seccion">
         <div className="seccion-cabecera">
+
           <h2>Sobre la tienda</h2>
           <p>
             Nacimos de una idea sencilla: que cualquier jugador pueda conseguir el mismo material
