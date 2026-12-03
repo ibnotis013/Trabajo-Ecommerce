@@ -1,0 +1,12 @@
+.catalogo {
+  padding-top: 3rem;
+}
+
+.catalogo-cabecera {
+  max-width: 680px;
+  margin-bottom: 2rem;
+}
+
+.catalogo-cabecera p {
+  margin: 0;
+}
