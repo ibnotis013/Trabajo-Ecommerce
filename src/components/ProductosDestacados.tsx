@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
-import ProductoCard from './ProductoCard'
-import { productos } from '../data/productos'
+import ProductoCard from './ProductCard'
+import { productos } from '../data/producto'
 import '../styles/destacados.css'
 
 const destacados = productos.filter((producto) => producto.destacado)
