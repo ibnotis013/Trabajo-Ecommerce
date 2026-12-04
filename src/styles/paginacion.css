@@ -1,0 +1,38 @@
+.paginacion {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 2.5rem;
+}
+
+.paginacion-lista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.paginacion-numero {
+  min-width: 42px;
+  height: 42px;
+  padding: 0 0.5rem;
+  background: var(--color-superficie);
+  color: var(--color-texto);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color var(--transicion), background var(--transicion);
+}
+
+.paginacion-numero:hover {
+  border-color: var(--color-rojo);
+}
+
+.paginacion-numero.activa {
+  background: var(--color-rojo);
+  border-color: var(--color-rojo);
+  color: #fff;
+}
