@@ -6,11 +6,11 @@ import alfombrillas from './alfombrillas.json'
 import cascos from './cascos.json'
 
 export const productos: Producto[] = [
-  ...(monitores as Producto[]),
-  ...(ratones as Producto[]),
-  ...(teclados as Producto[]),
-  ...(alfombrillas as Producto[]),
-  ...(cascos as Producto[]),
+  ...(monitores as unknown as Producto[]),
+  ...(ratones as unknown as Producto[]),
+  ...(teclados as unknown as Producto[]),
+  ...(alfombrillas as unknown as Producto[]),
+  ...(cascos as unknown as Producto[]),
 ]
 
 export function buscarProducto(id: string): Producto | undefined {
