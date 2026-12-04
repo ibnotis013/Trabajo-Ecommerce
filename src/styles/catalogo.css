@@ -4,9 +4,30 @@
 
 .catalogo-cabecera {
   max-width: 680px;
-  margin-bottom: 2rem;
+  margin-bottom: 1.5rem;
 }
 
 .catalogo-cabecera p {
   margin: 0;
+}
+
+.buscador {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  max-width: 640px;
+  margin-bottom: 2rem;
+}
+
+.buscador input {
+  flex: 1;
+  min-width: 200px;
+}
+
+.catalogo-vacio {
+  padding: 3rem 1rem;
+  text-align: center;
+  background: var(--color-superficie);
+  border: 1px dashed var(--color-borde);
+  border-radius: var(--radio);
 }
