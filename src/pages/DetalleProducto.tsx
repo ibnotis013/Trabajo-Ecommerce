@@ -1,12 +1,61 @@
-import { useParams } from 'react-router-dom'
+import { useState } from 'react'
+import { Link, useParams } from 'react-router-dom'
+import { buscarProducto } from '../data/producto'
+import { formatearPrecio } from '../utils/formato'
+import '../styles/detalle.css'
 
 function DetalleProducto() {
   const { id } = useParams()
+  const [imagenRota, setImagenRota] = useState(false)
+  const producto = id ? buscarProducto(id) : undefined
+
+  if (!producto) {
+    return (
+      <main className="contenedor detalle">
+        <h1>Producto no encontrado</h1>
+        <p>El producto que buscas no existe o ya no está disponible.</p>
+        <Link to="/catalogo" className="boton">
+          Volver al catálogo
+        </Link>
+      </main>
+    )
+  }
+
+  const { precio, precioOferta } = producto
+  const descuento = precioOferta !== undefined ? Math.round((1 - precioOferta / precio) * 100) : 0
 
   return (
-    <main className="contenedor">
-      <h1>Detalle de producto</h1>
-      <p>{id}</p>
+    <main className="contenedor detalle">
+      <Link to="/catalogo" className="detalle-volver">
+        ← Volver al catálogo
+      </Link>
+
+      <div className="detalle-principal">
+        <div className="detalle-imagen">
+          {precioOferta !== undefined && <span className="detalle-oferta">-{descuento}%</span>}
+          {imagenRota ? (
+            <span className="detalle-sin-imagen">{producto.marca}</span>
+          ) : (
+            <img src={producto.imagen} alt={producto.nombre} onError={() => setImagenRota(true)} />
+          )}
+        </div>
+
+        <div className="detalle-info">
+          <p className="detalle-marca">{producto.marca}</p>
+          <h1>{producto.nombre}</h1>
+          <div className="detalle-precios">
+            {precioOferta !== undefined ? (
+              <>
+                <span className="detalle-precio oferta">{formatearPrecio(precioOferta)}</span>
+                <span className="detalle-precio-antiguo">{formatearPrecio(precio)}</span>
+              </>
+            ) : (
+              <span className="detalle-precio">{formatearPrecio(precio)}</span>
+            )}
+          </div>
+          <p className="detalle-descripcion">{producto.descripcion}</p>
+        </div>
+      </div>
     </main>
   )
 }
