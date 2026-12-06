@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { buscarProducto } from '../data/producto'
+import { nombreCategoria } from '../utils/categorias'
 import { formatearPrecio } from '../utils/formato'
 import '../styles/detalle.css'
 
@@ -41,7 +42,9 @@ function DetalleProducto() {
         </div>
 
         <div className="detalle-info">
-          <p className="detalle-marca">{producto.marca}</p>
+          <p className="detalle-marca">
+            {producto.marca} · {nombreCategoria[producto.categoria]}
+          </p>
           <h1>{producto.nombre}</h1>
           <div className="detalle-precios">
             {precioOferta !== undefined ? (
@@ -56,6 +59,20 @@ function DetalleProducto() {
           <p className="detalle-descripcion">{producto.descripcion}</p>
         </div>
       </div>
+
+      <section className="detalle-especificaciones">
+        <h2>Especificaciones</h2>
+        <table className="detalle-tabla">
+          <tbody>
+            {Object.entries(producto.especificaciones).map(([nombre, valor]) => (
+              <tr key={nombre}>
+                <th scope="row">{nombre}</th>
+                <td>{valor}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
     </main>
   )
 }
