@@ -1,9 +1,11 @@
 import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
+import { useCarrito } from '../hooks/useCarrito'
 import '../styles/cabecera.css'
 
 function Cabecera() {
   const [abierto, setAbierto] = useState(false)
+  const { totalUnidades } = useCarrito()
 
   const cerrar = () => setAbierto(false)
 
@@ -36,6 +38,7 @@ function Cabecera() {
           </NavLink>
           <NavLink to="/carrito" onClick={cerrar}>
             Carrito
+            {totalUnidades > 0 && <span className="cabecera-contador">{totalUnidades}</span>}
           </NavLink>
         </nav>
       </div>

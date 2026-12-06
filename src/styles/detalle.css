@@ -136,3 +136,21 @@
     width: 45%;
   }
 }
+.detalle-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.detalle-acciones .boton {
+  padding: 0.9rem 2rem;
+  font-size: 1.05rem;
+}
+
+.detalle-aviso {
+  margin: 0;
+  color: var(--color-exito);
+  font-weight: 600;
+}

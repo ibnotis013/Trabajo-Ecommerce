@@ -1,13 +1,16 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { buscarProducto } from '../data/producto'
+import { useCarrito } from '../hooks/useCarrito'
 import { nombreCategoria } from '../utils/categorias'
 import { formatearPrecio } from '../utils/formato'
 import '../styles/detalle.css'
 
 function DetalleProducto() {
   const { id } = useParams()
+  const { anadir } = useCarrito()
   const [imagenRota, setImagenRota] = useState(false)
+  const [anadido, setAnadido] = useState(false)
   const producto = id ? buscarProducto(id) : undefined
 
   if (!producto) {
@@ -24,6 +27,12 @@ function DetalleProducto() {
 
   const { precio, precioOferta } = producto
   const descuento = precioOferta !== undefined ? Math.round((1 - precioOferta / precio) * 100) : 0
+
+  const anadirAlCarrito = () => {
+    anadir(producto.id)
+    setAnadido(true)
+    window.setTimeout(() => setAnadido(false), 2000)
+  }
 
   return (
     <main className="contenedor detalle">
@@ -57,6 +66,17 @@ function DetalleProducto() {
             )}
           </div>
           <p className="detalle-descripcion">{producto.descripcion}</p>
+
+          <div className="detalle-acciones">
+            <button type="button" className="boton" onClick={anadirAlCarrito}>
+              Añadir al carrito
+            </button>
+            {anadido && (
+              <p className="detalle-aviso" role="status">
+                Añadido. <Link to="/carrito">Ver carrito</Link>
+              </p>
+            )}
+          </div>
         </div>
       </div>
 
