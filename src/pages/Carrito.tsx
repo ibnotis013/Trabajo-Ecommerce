@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import ImagenProducto from '../components/ImagenProducto'
+import SelectorCantidad from '../components/SelectorCantidad'
 import { buscarProducto } from '../data/producto'
 import { useCarrito } from '../hooks/useCarrito'
 import { formatearPrecio } from '../utils/formato'
@@ -7,7 +8,7 @@ import { precioFinal } from '../utils/precio'
 import '../styles/carrito.css'
 
 function Carrito() {
-  const { lineas, total, totalUnidades } = useCarrito()
+  const { lineas, total, totalUnidades, cambiarCantidad } = useCarrito()
 
   if (lineas.length === 0) {
     return (
@@ -48,7 +49,10 @@ function Carrito() {
                   </h3>
                   <p className="carrito-unitario">{formatearPrecio(unitario)} / unidad</p>
                 </div>
-                <p className="carrito-cantidad-texto">Cantidad: {linea.cantidad}</p>
+                <SelectorCantidad
+                  cantidad={linea.cantidad}
+                  onCambiar={(cantidad) => cambiarCantidad(linea.id, cantidad)}
+                />
                 <p className="carrito-subtotal">{formatearPrecio(unitario * linea.cantidad)}</p>
               </li>
             )
