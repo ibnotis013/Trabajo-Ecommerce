@@ -8,7 +8,19 @@ import { precioFinal } from '../utils/precio'
 import '../styles/carrito.css'
 
 function Carrito() {
-  const { lineas, total, totalUnidades, cambiarCantidad } = useCarrito()
+  const { lineas, total, totalUnidades, cambiarCantidad, eliminar, vaciar } = useCarrito()
+
+  const confirmarEliminar = (id: string, nombre: string) => {
+    if (window.confirm(`¿Quieres eliminar “${nombre}” del carrito?`)) {
+      eliminar(id)
+    }
+  }
+
+  const confirmarVaciar = () => {
+    if (window.confirm('¿Seguro que quieres vaciar todo el carrito?')) {
+      vaciar()
+    }
+  }
 
   if (lineas.length === 0) {
     return (
@@ -26,7 +38,12 @@ function Carrito() {
 
   return (
     <main className="contenedor carrito">
-      <h1>Carrito</h1>
+      <div className="carrito-cabecera">
+        <h1>Carrito</h1>
+        <button type="button" className="boton boton-peligro" onClick={confirmarVaciar}>
+          Vaciar carrito
+        </button>
+      </div>
 
       <div className="carrito-contenido">
         <ul className="carrito-lista">
@@ -53,7 +70,16 @@ function Carrito() {
                   cantidad={linea.cantidad}
                   onCambiar={(cantidad) => cambiarCantidad(linea.id, cantidad)}
                 />
-                <p className="carrito-subtotal">{formatearPrecio(unitario * linea.cantidad)}</p>
+                <div className="carrito-fin">
+                  <p className="carrito-subtotal">{formatearPrecio(unitario * linea.cantidad)}</p>
+                  <button
+                    type="button"
+                    className="carrito-eliminar"
+                    onClick={() => confirmarEliminar(producto.id, producto.nombre)}
+                  >
+                    Eliminar
+                  </button>
+                </div>
               </li>
             )
           })}
