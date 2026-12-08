@@ -1,0 +1,103 @@
+.jugadores {
+  padding-top: 3rem;
+}
+
+.jugadores-cabecera {
+  max-width: 680px;
+  margin-bottom: 2rem;
+}
+
+.jugadores-cabecera p {
+  margin: 0;
+}
+
+.jugadores-rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 1.5rem;
+}
+
+.jugador-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-top: 3px solid var(--color-rojo);
+  border-radius: var(--radio);
+  transition: border-color var(--transicion), transform var(--transicion);
+}
+
+.jugador-card:hover {
+  border-color: var(--color-rojo);
+  transform: translateY(-4px);
+}
+
+.jugador-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 64px;
+  height: 64px;
+  background: var(--color-rojo-oscuro);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.jugador-equipo {
+  margin: 1rem 0 0.25rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-rojo);
+}
+
+.jugador-card h2 {
+  margin-bottom: 0.25rem;
+}
+
+.jugador-card h2 a {
+  color: var(--color-texto);
+}
+
+.jugador-card h2 a:hover {
+  color: var(--color-rojo);
+}
+
+.jugador-subtitulo {
+  margin: 0;
+}
+
+.jugador-card-lista {
+  margin: 1.25rem 0 1.5rem;
+}
+
+.jugador-card-lista li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--color-borde);
+  font-size: 0.9rem;
+}
+
+.jugador-card-lista span {
+  flex-shrink: 0;
+  color: var(--color-texto-suave);
+}
+
+.jugador-card-lista strong {
+  font-weight: 600;
+  text-align: right;
+  color: var(--color-texto);
+}
+
+.jugador-card .boton {
+  width: 100%;
+  margin-top: auto;
+}
