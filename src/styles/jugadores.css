@@ -101,3 +101,96 @@
   width: 100%;
   margin-top: auto;
 }
+.jugador {
+  padding-top: 2.5rem;
+}
+
+.jugador-volver {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.jugador-cabecera {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.jugador-cabecera .jugador-avatar {
+  width: 96px;
+  height: 96px;
+  font-size: 2rem;
+}
+
+.jugador-cabecera .jugador-equipo {
+  margin-top: 0;
+}
+
+.jugador-cabecera h1 {
+  margin-bottom: 0.25rem;
+}
+
+.jugador-ajustes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin: 0;
+}
+
+.jugador-ajustes div {
+  padding: 1.25rem;
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+}
+
+.jugador-ajustes dt {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-texto-suave);
+}
+
+.jugador-ajustes dd {
+  margin: 0.25rem 0 0;
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--color-texto);
+}
+
+.jugador-setup {
+  margin-top: 3rem;
+}
+
+.jugador-setup-cabecera {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.jugador-setup-cabecera h2 {
+  margin-bottom: 0.25rem;
+}
+
+.jugador-setup-cabecera p {
+  margin: 0;
+}
+
+.jugador-aviso {
+  margin: 0.5rem 0 0;
+  color: var(--color-exito);
+  font-weight: 600;
+}
+
+@media (max-width: 560px) {
+  .jugador-cabecera {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
