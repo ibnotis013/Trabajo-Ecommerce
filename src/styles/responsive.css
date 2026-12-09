@@ -1,0 +1,47 @@
+@media (max-width: 768px) {
+  .seccion,
+  .destacados {
+    padding-top: 3rem;
+  }
+
+  .catalogo,
+  .carrito,
+  .detalle,
+  .jugadores,
+  .jugador {
+    padding-top: 2rem;
+  }
+
+  .pie {
+    margin-top: 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contenedor {
+    padding: 0 1rem;
+  }
+
+  .portada-botones .boton,
+  .detalle-acciones .boton,
+  .jugador-setup-cabecera .boton {
+    width: 100%;
+  }
+
+  .buscador .boton {
+    flex: 1;
+  }
+
+  .paginacion {
+    gap: 0.5rem;
+  }
+
+  .paginacion-numero {
+    min-width: 38px;
+    height: 38px;
+  }
+
+  .detalle-precio {
+    font-size: 1.8rem;
+  }
+}
