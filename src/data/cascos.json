@@ -8,7 +8,7 @@
     "precioOferta": 69,
     "destacado": true,
     "descripcion": "Los cascos que más se ven en los escenarios. Cómodos para jornadas largas y con un sonido muy claro.",
-    "imagen": "/img/productos/hyperx-cloud-ii.svg",
+    "imagen": "public/img/productos/hyperx_cloud_ii_wireless_1_main.png",
     "especificaciones": {
       "Tipo": "Cerrados con cable",
       "Sonido": "Estéreo y virtual 7.1",
@@ -24,7 +24,7 @@
     "precio": 99,
     "destacado": false,
     "descripcion": "Cámaras de doble cavidad para separar graves y medios, con un sonido muy limpio.",
-    "imagen": "/img/productos/hyperx-cloud-alpha.svg",
+    "imagen": "public/img/productos/hyperx_cloud_alpha_wireless_1_main.png",
     "especificaciones": {
       "Tipo": "Cerrados con cable",
       "Sonido": "Estéreo",
@@ -40,7 +40,7 @@
     "precio": 249,
     "destacado": false,
     "descripcion": "Cascos inalámbricos con drivers de grafeno pensados para el juego competitivo.",
-    "imagen": "/img/productos/logitech-g-pro-x-2-lightspeed.svg",
+    "imagen": "public/img/productos/41CZ9GzREZL.png",
     "especificaciones": {
       "Tipo": "Cerrados inalámbricos",
       "Sonido": "Drivers de grafeno de 50 mm",
@@ -57,7 +57,7 @@
     "precioOferta": 159,
     "destacado": false,
     "descripcion": "Ligeros, inalámbricos y con sonido muy definido para escuchar los pasos del rival.",
-    "imagen": "/img/productos/razer-blackshark-v2-pro.svg",
+    "imagen": "public/img/productos/razer-blackshark-v2-pro-2023.png",
     "especificaciones": {
       "Tipo": "Cerrados inalámbricos",
       "Sonido": "Drivers TriForce Titanium de 50 mm",

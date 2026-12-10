@@ -26,7 +26,7 @@
     "precio": 699,
     "destacado": false,
     "descripcion": "La versión más asequible de la gama OLED Ace de ASUS. 540 Hz en un panel OLED de 24,5 pulgadas pensado para shooters competitivos.",
-    "imagen": "/img/productos/asus-rog-strix-oled-xg259qwpg-ace.svg",
+    "imagen": "/img/productos/monitor_asus.png",
     "especificaciones": {
       "Tamaño": "24,5\"",
       "Panel": "OLED",
@@ -45,7 +45,7 @@
     "precioOferta": 499,
     "destacado": false,
     "descripcion": "Monitor oficial de los torneos BLAST Premier 2026. Panel Fast TN de 24,1 pulgadas con una frecuencia de refresco altísima para no perder ni un frame.",
-    "imagen": "/img/productos/asus-rog-strix-xg248qsg-ace.svg",
+    "imagen": "public/img/productos/41Q-6uUuu+L.png",
     "especificaciones": {
       "Tamaño": "24,1\"",
       "Panel": "Fast TN",
@@ -63,7 +63,7 @@
     "precio": 999,
     "destacado": true,
     "descripcion": "El monitor más rápido de ZOWIE: Fast TN a 600 Hz con DyAc 2 para una claridad de movimiento brutal. Lo usan jugadores como donk, m0NESY o NiKo.",
-    "imagen": "/img/productos/zowie-xl2586x-plus.svg",
+    "imagen": "public/img/productos/K0001298681.png",
     "especificaciones": {
       "Tamaño": "24,1\"",
       "Panel": "Fast TN",
@@ -82,7 +82,7 @@
     "precio": 699,
     "destacado": false,
     "descripcion": "400 Hz con panel Fast TN y DyAc 2. El punto medio de la gama X+ para quien quiere la claridad de ZOWIE sin llegar a los 600 Hz.",
-    "imagen": "/img/productos/zowie-xl2566x-plus.svg",
+    "imagen": "public/img/productos/1-xl2586x-front-iemc.png",
     "especificaciones": {
       "Tamaño": "24,5\"",
       "Panel": "Fast TN",
@@ -101,7 +101,7 @@
     "precioOferta": 529,
     "destacado": true,
     "descripcion": "El monitor más usado por los profesionales de CS2. 360 Hz con DyAc+ y la estética sobria de siempre de ZOWIE.",
-    "imagen": "/img/productos/zowie-xl2566k.svg",
+    "imagen": "public/img/productos/510FrujvxYL.png",
     "especificaciones": {
       "Tamaño": "24,5\"",
       "Panel": "TN",
@@ -120,7 +120,7 @@
     "precioOferta": 399,
     "destacado": false,
     "descripcion": "Un clásico de los torneos. 240 Hz con DyAc+, perfecto para empezar a jugar en serio sin gastar una fortuna.",
-    "imagen": "/img/productos/zowie-xl2546k.svg",
+    "imagen": "public/img/productos/K0001298681.png",
     "especificaciones": {
       "Tamaño": "24,5\"",
       "Panel": "TN",
