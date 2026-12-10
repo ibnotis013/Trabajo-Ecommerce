@@ -6,6 +6,7 @@ import { buscarProducto } from '../data/producto'
 import { useCarrito } from '../hooks/useCarrito'
 import type { Producto } from '../types/producto'
 import { formatearPrecio } from '../utils/formato'
+import FotoJugador from '../components/FotoJugador'
 import { precioFinal } from '../utils/precio'
 import '../styles/jugadores.css'
 

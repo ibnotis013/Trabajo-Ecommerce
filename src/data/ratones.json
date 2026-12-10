@@ -8,7 +8,7 @@
     "precioOferta": 149,
     "destacado": true,
     "descripcion": "El ratón más usado en la escena profesional de Counter-Strike. Forma simétrica, 60 gramos e inalámbrico LIGHTSPEED.",
-    "imagen": "public/img/productos/logitech-g-pro-x-superlight-2.png",
+    "imagen": "/public/img/productos/logitech-g-pro-x-superlight-2.png",
     "especificaciones": {
       "Peso": "60 g",
       "Sensor": "HERO 2",
@@ -26,7 +26,7 @@
     "precio": 169,
     "destacado": false,
     "descripcion": "La versión ergonómica del Superlight 2, diseñada junto a jugadores profesionales para quien prefiere apoyar toda la mano.",
-    "imagen": "public/img/productos/test-logitech-g-pro-x-superlight-2-dex (1).png",
+    "imagen": "/public/img/productos/test-logitech-g-pro-x-superlight-2-dex (1).png",
     "especificaciones": {
       "Peso": "60 g",
       "Sensor": "HERO 2",
@@ -44,7 +44,7 @@
     "precio": 179,
     "destacado": true,
     "descripcion": "La última generación del ergonómico más famoso de Razer. Más ligero que nunca y con sensor Focus Pro de nueva generación.",
-    "imagen": "public/img/productos/35263.png",
+    "imagen": "/public/img/productos/35263.png",
     "especificaciones": {
       "Peso": "56 g",
       "Sensor": "Focus Pro 45K",
@@ -63,7 +63,7 @@
     "precioOferta": 129,
     "destacado": false,
     "descripcion": "El ergonómico que conquistó a medio circuito profesional. Una forma probada durante años, ahora a un precio más bajo.",
-    "imagen": "public/img/productos/1657-razer-deathadder-v3-pro-raton-gaming-inalambrico-30000-dpi-negro.png",
+    "imagen": "/public/img/productos/1657-razer-deathadder-v3-pro-raton-gaming-inalambrico-30000-dpi-negro.png",
     "especificaciones": {
       "Peso": "63 g",
       "Sensor": "Focus Pro 30K",
@@ -81,7 +81,7 @@
     "precio": 179,
     "destacado": false,
     "descripcion": "Simétrico, ultraligero y desarrollado con jugadores de élite. La opción de Razer para quien busca velocidad pura.",
-    "imagen": "public/img/productos/1748-razer-viper-v3-pro-raton-gaming-inalambrico-35000-dpi-negro.png",
+    "imagen": "/public/img/productos/1748-razer-viper-v3-pro-raton-gaming-inalambrico-35000-dpi-negro.png",
     "especificaciones": {
       "Peso": "54 g",
       "Sensor": "Focus Pro 35K",
@@ -99,7 +99,7 @@
     "precio": 149,
     "destacado": false,
     "descripcion": "La forma EC de toda la vida, ahora sin cable. Sin software ni florituras: conectar y jugar.",
-    "imagen": "public/img/productos/Benq-zowie-ec2-cw-icon.png",
+    "imagen": "/public/img/productos/Benq-zowie-ec2-cw-icon.png",
     "especificaciones": {
       "Peso": "77 g",
       "Sensor": "3370",

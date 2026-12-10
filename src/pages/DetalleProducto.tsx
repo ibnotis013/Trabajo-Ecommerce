@@ -4,6 +4,7 @@ import { buscarProducto } from '../data/producto'
 import { useCarrito } from '../hooks/useCarrito'
 import { nombreCategoria } from '../utils/categorias'
 import { formatearPrecio } from '../utils/formato'
+import FotoJugador from '../components/FotoJugador'
 import '../styles/detalle.css'
 
 function DetalleProducto() {
